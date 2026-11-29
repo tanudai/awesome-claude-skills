@@ -201,6 +201,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [Tailored Resume Generator](./tailored-resume-generator/) - Analyzes job descriptions and generates tailored resumes that highlight relevant experience, skills, and achievements to maximize interview chances.
 - [ship-learn-next](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/ship-learn-next) - Skill to help iterate on what to build or learn next, based on feedback loops.
 - [tapestry](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/tapestry) - Interlink and summarize related documents into knowledge networks.
+- [astrodai-astrology](https://github.com/tanudai/astrodai-mcp/tree/main/skills/astrodai-astrology) - Accurate Vedic birth chart answers from a free calculation server instead of model guesses: rising sign, nakshatra, current dasha, life areas, birth-time sensitivity and panchang. Pairs with [astrodai-file-reader](https://github.com/tanudai/astrodai-mcp/tree/main/skills/astrodai-file-reader), which answers only from your own Astrodai chart file.
 
 ### Collaboration & Project Management
 
